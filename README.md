@@ -31,8 +31,8 @@ Post-Silence Aesthetics, Algorithmic Culture, Contemporary Art, Identity, Artifi
 ## Links
 
 - [Read on Zenodo](https://doi.org/10.5281/zenodo.21642796)
-- [View on Nebešt](https://namiraholdingcompany.com/brands-nebest-foundation-post-silence-aesthetics/)
-
+- [View on Nebešt](https://namiraholdingcompany.com/brands/nebest-foundation/post-silence-aesthetics/)
+  
 ---
 
 ## Research Statement
